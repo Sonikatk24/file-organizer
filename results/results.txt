@@ -1,0 +1,4 @@
+notes.txt -> txt/
+photo.jpg -> jpg/
+report.pdf -> pdf/
+todo.txt -> txt/
